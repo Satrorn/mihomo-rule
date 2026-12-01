@@ -1103,6 +1103,7 @@
 +.aliaswavefront.com
 +.alibabacloud.com
 +.alibabacloud.com.hk
++.alibabacloudsso.com
 +.alicloud.com
 +.aliengu.com
 +.alienware.biz
