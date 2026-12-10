@@ -1,3 +1,4 @@
++..com
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -3203,6 +3204,7 @@
 +.blogs.com
 +.blogs.tampabay.com
 +.blogsmithmedia.com
++.blogspot.co000webhost.com
 +.blogspot.com
 +.blogspot.com.co
 +.blogspot.hk
@@ -3689,6 +3691,7 @@
 +.bsappapi.cc
 +.bsappapi.com
 +.bscdnweb.com
++.bskdemux.org
 +.bsky.chat
 +.bsky.network
 +.bsky.social
@@ -4944,6 +4947,7 @@
 +.cr
 +.crabporn.com
 +.crackle.com
++.crackle.coy.chat
 +.craftifyx.com
 +.craigslist.org
 +.crankplayer.com
@@ -8097,11 +8101,13 @@
 +.full:rsshub.woodland.cafe
 +.full:rsshub2.asailor.org
 +.full:ssl-lvlt.cdn.ea.com
++.full:stdtime.gov.hk
 +.full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 +.full:time.apple.com
 +.full:time.asia.apple.com
 +.full:time.euro.apple.com
 +.full:time.facebook.com
++.full:time.hko.hk
 +.full:time1.facebook.com
 +.full:time2.facebook.com
 +.full:time3.facebook.com
@@ -8455,6 +8461,7 @@
 +.getboxer.com
 +.getbraintree.com
 +.getbumptop.com
++.getbuzg.com
 +.getbuzzsaw.com
 +.getchu.com
 +.getcloak.com
@@ -8714,7 +8721,7 @@
 +.gobeatsye.com
 +.gobet.cc
 +.gobianywhere.com
-+.goblocks.com
++.goblockddle.com
 +.goblox.com
 +.gobuildx.net
 +.gobuyonlinestore.net
@@ -10615,6 +10622,7 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
++.institk.org
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -13402,6 +13410,7 @@
 +.movika.com
 +.moxing.mobi
 +.moxing.news
++.moy
 +.moystoys.com
 +.mozaws.net
 +.mozgcp.net
@@ -17030,6 +17039,7 @@
 +.s-nbcnews.com
 +.s-rewards.hk
 +.s-xoom.com
++.s.com
 +.s.team
 +.s1heng.com
 +.s1s1s1.com
@@ -17262,6 +17272,7 @@
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
++.searx.meut-tibetain.org
 +.seat
 +.seatguru.com
 +.seattlefdc.com
@@ -17778,6 +17789,7 @@
 +.simsquad.com
 +.simulationsquad.com
 +.sina.com.hk
++.sinchew.com.mkepard.com
 +.sing68.com
 +.singfortibet.com
 +.singlelogin.me
@@ -18351,6 +18363,7 @@
 +.stcgroup
 +.stcroixmosquito.com
 +.stcroixmosquitoproject.com
++.stdtime.gov.hk
 +.steam-api.com
 +.steam-chat.com
 +.steam.apac.qtlglb.com
@@ -19259,6 +19272,7 @@
 +.tiltbrush.com
 +.timdir.com
 +.time.com
++.time.hko.hk
 +.timefxapp.com
 +.timeinc.net
 +.timelinestoryteller.com
@@ -20039,11 +20053,13 @@
 +.ur7s.com
 +.uraban.me
 +.urasma.com
++.urbandictiojim.com
 +.urbandictionary.com
 +.urbansurvival.com
 +.urchin.com
 +.urduvoa.com
 +.urhtbooks.com
++.urlborer.com
 +.urlborg.com
 +.urlgalleries.net
 +.urlparser.com
@@ -20292,7 +20308,6 @@
 +.viber.co
 +.viber.com
 +.viber.me
-+.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
@@ -21274,6 +21289,7 @@
 +.www-paypal.info
 +.www-sms-apple.com
 +.www.destinationurl.com
++.www.gmizsaw.com
 +.www.lamenhu.com
 +.www.msn.com
 +.www.orchidbbs.com
@@ -21310,6 +21326,7 @@
 +.wzzyw.buzz
 +.x-art.com
 +.x-artvideo.net
++.x-berr.vica.info
 +.x-berry.com
 +.x-caprice.com
 +.x-fetish.org
@@ -21947,6 +21964,7 @@
 +.xyy69.info
 +.xzxxporn.com
 +.xzxxtube.com
++.y.com
 +.y2mate.com
 +.ya.cc
 +.yaddal.tv
