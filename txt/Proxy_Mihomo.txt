@@ -1,4 +1,3 @@
-+..com
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -577,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -3204,7 +3202,6 @@
 +.blogs.com
 +.blogs.tampabay.com
 +.blogsmithmedia.com
-+.blogspot.co000webhost.com
 +.blogspot.com
 +.blogspot.com.co
 +.blogspot.hk
@@ -3691,7 +3688,6 @@
 +.bsappapi.cc
 +.bsappapi.com
 +.bscdnweb.com
-+.bskdemux.org
 +.bsky.chat
 +.bsky.network
 +.bsky.social
@@ -4947,7 +4943,6 @@
 +.cr
 +.crabporn.com
 +.crackle.com
-+.crackle.coy.chat
 +.craftifyx.com
 +.craigslist.org
 +.crankplayer.com
@@ -8461,7 +8456,6 @@
 +.getboxer.com
 +.getbraintree.com
 +.getbumptop.com
-+.getbuzg.com
 +.getbuzzsaw.com
 +.getchu.com
 +.getcloak.com
@@ -8721,7 +8715,7 @@
 +.gobeatsye.com
 +.gobet.cc
 +.gobianywhere.com
-+.goblockddle.com
++.goblocks.com
 +.goblox.com
 +.gobuildx.net
 +.gobuyonlinestore.net
@@ -10622,7 +10616,6 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
-+.institk.org
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -11442,6 +11435,7 @@
 +.jyxf.net
 +.jzydh.com
 +.k-doujin.net
++.k.org
 +.k9vidz.com
 +.ka-wai.com
 +.kaamuu.com
@@ -13410,7 +13404,6 @@
 +.movika.com
 +.moxing.mobi
 +.moxing.news
-+.moy
 +.moystoys.com
 +.mozaws.net
 +.mozgcp.net
@@ -16213,6 +16206,7 @@
 +.pru
 +.prudential
 +.ps
++.ps-exchang+.aaa
 +.ps-exchange.com
 +.psblog.name
 +.pscdn.co
@@ -17039,7 +17033,6 @@
 +.s-nbcnews.com
 +.s-rewards.hk
 +.s-xoom.com
-+.s.com
 +.s.team
 +.s1heng.com
 +.s1s1s1.com
@@ -17049,7 +17042,7 @@
 +.s8ds5gfm.xyz
 +.s8forum.com
 +.sa
-+.saarland
++.saarlane.com
 +.saas-support.com
 +.saasexch.cc
 +.saasexch.co
@@ -17272,7 +17265,6 @@
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
-+.searx.meut-tibetain.org
 +.seat
 +.seatguru.com
 +.seattlefdc.com
@@ -17789,7 +17781,6 @@
 +.simsquad.com
 +.simulationsquad.com
 +.sina.com.hk
-+.sinchew.com.mkepard.com
 +.sing68.com
 +.singfortibet.com
 +.singlelogin.me
@@ -20053,13 +20044,11 @@
 +.ur7s.com
 +.uraban.me
 +.urasma.com
-+.urbandictiojim.com
 +.urbandictionary.com
 +.urbansurvival.com
 +.urchin.com
 +.urduvoa.com
 +.urhtbooks.com
-+.urlborer.com
 +.urlborg.com
 +.urlgalleries.net
 +.urlparser.com
@@ -20308,6 +20297,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
@@ -21289,7 +21279,6 @@
 +.www-paypal.info
 +.www-sms-apple.com
 +.www.destinationurl.com
-+.www.gmizsaw.com
 +.www.lamenhu.com
 +.www.msn.com
 +.www.orchidbbs.com
@@ -21326,7 +21315,6 @@
 +.wzzyw.buzz
 +.x-art.com
 +.x-artvideo.net
-+.x-berr.vica.info
 +.x-berry.com
 +.x-caprice.com
 +.x-fetish.org
@@ -21964,7 +21952,6 @@
 +.xyy69.info
 +.xzxxporn.com
 +.xzxxtube.com
-+.y.com
 +.y2mate.com
 +.ya.cc
 +.yaddal.tv
