@@ -576,6 +576,7 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
++.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -3799,6 +3800,7 @@
 +.buycheapbeatsdreuk.com
 +.buydrdrebeatbox.com
 +.buyfast-paysmart.net
++.buygpt.pro
 +.buyingfacebooklikes.com
 +.buyitnow.com
 +.buyitnow.net
@@ -11435,7 +11437,6 @@
 +.jyxf.net
 +.jzydh.com
 +.k-doujin.net
-+.k.org
 +.k9vidz.com
 +.ka-wai.com
 +.kaamuu.com
@@ -16206,7 +16207,6 @@
 +.pru
 +.prudential
 +.ps
-+.ps-exchang+.aaa
 +.ps-exchange.com
 +.psblog.name
 +.pscdn.co
@@ -16419,6 +16419,7 @@
 +.qutebrowser.org
 +.qvodzy.org
 +.qwant.com
++.qwen.com
 +.qx.net
 +.qxbbs.org
 +.qysg.cc
@@ -17042,7 +17043,7 @@
 +.s8ds5gfm.xyz
 +.s8forum.com
 +.sa
-+.saarlane.com
++.saarland
 +.saas-support.com
 +.saasexch.cc
 +.saasexch.co
