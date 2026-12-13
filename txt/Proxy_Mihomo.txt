@@ -576,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1071,6 +1070,7 @@
 +.al
 +.al-islam.com
 +.al-qimmah.net
++.al.media
 +.alabout.com
 +.alanhou.com
 +.alasbarricadas.org
@@ -1344,6 +1344,7 @@
 +.amzndns.net
 +.amzndns.org
 +.amznl.com
++.an+.aaa
 +.anacams.com
 +.anaconda.cloud
 +.anaconda.com
