@@ -1083,6 +1083,7 @@
 +.alexanderstreet.com
 +.alexlur.org
 +.alfa.me
++.alfabank.sale
 +.alfera.com.hk
 +.alforattv.net
 +.alfredapp.com
@@ -4676,6 +4677,7 @@
 +.cloudinsights.com
 +.cloudlive.com
 +.cloudlock.com
++.cloudlock.com000webhost.com
 +.cloudmagic.com
 +.cloudn.me
 +.cloudrobotics.com
@@ -5371,6 +5373,7 @@
 +.dellcdn.com
 +.dellcommunity.com
 +.dellcomunidade.com
++.dellcudemux.org
 +.dellcustomerservice.com
 +.delldesignsystem.com
 +.delldrivers.com
@@ -18409,6 +18412,7 @@
 +.stockholm
 +.stocking-tease.com
 +.stockingfetishvideo.com
++.stomerservice.com
 +.stonefoxlingerie.com
 +.stonefoxproductions.com
 +.stoporganharvesting.org
@@ -19273,6 +19277,7 @@
 +.timestalks.com
 +.timeweb.cloud
 +.timeweb.com
++.timeweb.org
 +.timeweb.tech
 +.timi1.me
 +.timo0.com
@@ -19728,6 +19733,7 @@
 +.twavking.com
 +.twbbs.org
 +.twblogger.com
++.twc1.net
 +.twcomix.com
 +.twdvd.com
 +.tweakadmin.com
@@ -22172,6 +22178,7 @@
 +.youtrack.cloud
 +.youtrannytube.com
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.co
 +.youtube.com
