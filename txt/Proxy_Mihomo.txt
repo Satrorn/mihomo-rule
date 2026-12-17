@@ -1,4 +1,3 @@
-+..vica.info
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -2158,7 +2157,6 @@
 +.avito.tech
 +.avizoon.site
 +.avizoone.com
-+.avjack.com
 +.avjb.com
 +.avjiasu.com
 +.avjoy.me
@@ -9476,7 +9474,6 @@
 +.hf-iphone.com
 +.hf.co
 +.hf.space
-+.hfox.com
 +.hg.cool
 +.hgamer.pro
 +.hgseav.com
@@ -9598,6 +9595,7 @@
 +.hkgreenradio.org
 +.hkheadline.com
 +.hkhkhk.com
++.hkhrc.org.hk
 +.hkhrm.org.hk
 +.hkjc.com
 +.hkjp.org
@@ -11265,7 +11263,6 @@
 +.jkf.net
 +.jkface.net
 +.jkforum.net
-+.jkhrc.org.hk
 +.jkub.com
 +.jkycjk.mom
 +.jkzvz.shop
@@ -12104,7 +12101,6 @@
 +.lizhizhuangbi.com
 +.lk
 +.lkcn.net
-+.lkepard.com
 +.ll82y2ifdd.top
 +.llama.com
 +.llbd10.shop
@@ -12654,7 +12650,6 @@
 +.mcdonalds.hk
 +.mcdonaldsapps.com
 +.mcdonaldsarabia.com
-+.mcdonjim.com
 +.mceindex.com
 +.mcfog.com
 +.mcisco.com
@@ -13238,7 +13233,6 @@
 +.mom-gfs.com
 +.mom-sex-videos.com
 +.mom50.com
-+.momalition.com
 +.momami18.livedoor.blog
 +.momentumms.com
 +.momesear-chs.buzz
@@ -15048,7 +15042,7 @@
 +.pacopacomama.com
 +.paddle.com
 +.paddleapi.com
-+.padmanet.aldsarabia.com
++.padmanet.com
 +.paerosnen.club
 +.page
 +.page.link
@@ -16192,7 +16186,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
-+.provideocoa.com
++.provideocoalition.com
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
@@ -17258,7 +17252,6 @@
 +.scrolller.com
 +.sculpoly.com
 +.sd
-+.sdb.info
 +.sdcountybmw.com
 +.sdnice.one
 +.sdnitube.buzz
@@ -19613,7 +19606,6 @@
 +.tubaholic.com
 +.tube-pornomovs.com
 +.tube-sex-videos.com
-+.tube.club
 +.tube.com
 +.tube188.com
 +.tube2011.com
@@ -20309,6 +20301,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
