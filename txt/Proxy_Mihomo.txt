@@ -567,7 +567,6 @@
 +.9xav.cc
 +.9xlove.xyz
 +.9zipai.net
-+.a+.drsunacademy.com
 +.a-hentai.tv
 +.a-msedge.net
 +.a-normal-day.com
@@ -1168,6 +1167,7 @@
 +.allstate
 +.allswingersclubs.org
 +.ally
++.alm
 +.almalinux.org
 +.almasdarnews.com
 +.almostmy.com
@@ -1184,7 +1184,6 @@
 +.alphera.com
 +.alphera.com.hk
 +.alphera.net
-+.alpherabriefdream.com
 +.alpherafinance.com.hk
 +.alpherafs.com.hk
 +.alpinelinux.org
@@ -2359,7 +2358,6 @@
 +.badiucao.com
 +.badjojo.com
 +.badoinkvr.com
-+.badoo.com
 +.badsexygirl.com
 +.badteenspunished.com
 +.badvirtue.com
@@ -3442,7 +3440,6 @@
 +.bmwsummerschool.com
 +.bmwtampabay.com
 +.bmwusa.com
-+.bmwusasalition.com
 +.bmwusaservice.com
 +.bmwusatires.com
 +.bmwusfactory.com
@@ -3666,6 +3663,7 @@
 +.bridgestonetire.com
 +.bridgestonevan.com
 +.bridgestonewx.com
++.briefdream.com
 +.brightcove.com
 +.brightcove.net
 +.brightcove.services
@@ -3681,7 +3679,6 @@
 +.broadbandreports.com
 +.broadbook.com
 +.broadcom.com
-+.broadcom.coms
 +.broadpressinc.com
 +.brocaproject.com
 +.brockbbs.com
@@ -4369,7 +4366,6 @@
 +.chicksonblackdicks.com
 +.chickstagram.com
 +.chickteases.com
-+.chietancommunity.org
 +.chikiporn.com
 +.chillingo.com
 +.chimeforchange.org
@@ -5976,6 +5972,7 @@
 +.dropboxusercontent.com
 +.droplr.com
 +.drpc.org
++.drsunacademy.com
 +.drtuber.com
 +.drunk6.com
 +.drunkenstepfather.com
@@ -10902,6 +10899,7 @@
 +.itnel.com
 +.itools.info
 +.itripto.com
++.itsacg.com
 +.itsaol.com
 +.itsbetterwhenyouwinit.com
 +.itsfuck.com
@@ -12301,7 +12299,6 @@
 +.lxqt-project.org
 +.lxxlxx.com
 +.ly
-+.lyfhk.nerteldoc.com
 +.lyfhk.net
 +.lysol.com
 +.lysol.net
@@ -14612,6 +14609,7 @@
 +.nytstyle.com
 +.nz
 +.nzchinese.com
++.o.com
 +.o365weve-dev.com
 +.o365weve-ppe.com
 +.o365weve.com
@@ -15051,7 +15049,7 @@
 +.pacopacomama.com
 +.paddle.com
 +.paddleapi.com
-+.padmanet.dreus.com
++.padmanet.com
 +.paerosnen.club
 +.page
 +.page.link
@@ -16195,6 +16193,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
++.provideocoalition.com
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
@@ -16986,7 +16985,6 @@
 +.rukoebxx.com
 +.rukor.org
 +.rulaisc-tv.buzz
-+.rule34.uervice.com
 +.rule34h.com
 +.rule34pornvids.com
 +.rule34video.com
@@ -19184,7 +19182,6 @@
 +.tiava.com
 +.tiava1.com
 +.tiaz.site
-+.tibdigital.net
 +.tiberiumalliances.com
 +.tibet-foundation.org
 +.tibet-info.net
@@ -20059,6 +20056,7 @@
 +.upornia.com
 +.uproxy.org
 +.upsangel.com
++.uptodown.co# NAME: Proxy
 +.uptodown.com
 +.upwill.org
 +.upwork.com
