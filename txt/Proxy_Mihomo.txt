@@ -1167,7 +1167,6 @@
 +.allstate
 +.allswingersclubs.org
 +.ally
-+.alm
 +.almalinux.org
 +.almasdarnews.com
 +.almostmy.com
@@ -2358,6 +2357,7 @@
 +.badiucao.com
 +.badjojo.com
 +.badoinkvr.com
++.badoo.com
 +.badsexygirl.com
 +.badteenspunished.com
 +.badvirtue.com
@@ -8881,6 +8881,7 @@
 +.gopivotal.net
 +.goporngate.com
 +.goproxing.net
++.goqsystem.com
 +.goragay.com
 +.gordonmoore.com
 +.goreforum.com
@@ -12198,6 +12199,7 @@
 +.lotte
 +.lotuslight.org.hk
 +.louisvuitton.com
++.lovableproject.com
 +.love4porn.com
 +.love6.tv
 +.love7.xyz
@@ -14609,7 +14611,6 @@
 +.nytstyle.com
 +.nz
 +.nzchinese.com
-+.o.com
 +.o365weve-dev.com
 +.o365weve-ppe.com
 +.o365weve.com
@@ -17579,6 +17580,7 @@
 +.sh-xuxingda.com
 +.sh83.xyz
 +.shadbase.com
++.shadcn.com
 +.shadeyouvpn.com
 +.shadowcomplex.com
 +.shadowlaunch.com
@@ -20056,7 +20058,6 @@
 +.upornia.com
 +.uproxy.org
 +.upsangel.com
-+.uptodown.co# NAME: Proxy
 +.uptodown.com
 +.upwill.org
 +.upwork.com
@@ -20151,6 +20152,7 @@
 +.v-av.com
 +.v.recipes
 +.v.roucdn
++.v0.com
 +.v2.help
 +.v2.hysteria.network
 +.v2ex.co
@@ -20246,7 +20248,9 @@
 +.vepornhd.club
 +.veporno.net
 +.vercel-dns.com
++.vercel-insights.com
 +.vercel-status.com
++.vercel-storage.com
 +.vercel.blog
 +.vercel.com
 +.vercel.events
