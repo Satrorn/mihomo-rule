@@ -395,6 +395,7 @@
 +.5fang.cc
 +.5i01.com
 +.5isotoi5.org
++.5lm# NAME: Proxy
 +.5lml.com
 +.5maodang.com
 +.5mb48g.com
@@ -623,6 +624,7 @@
 +.aboutyourmini.com
 +.abpchina.org
 +.abplive.com
++.abriefdream.com
 +.absoluporn.com
 +.absolutewhores.com
 +.abudhabi
@@ -990,6 +992,7 @@
 +.airwick.net
 +.airwick.tv
 +.airwickarabia.com
++.airwut-tibetain.org
 +.aisejushi.com
 +.aisex.com
 +.aishegw.com
@@ -1117,6 +1120,7 @@
 +.alienware.com
 +.alienware.hk
 +.alienware.net
++.alition.com
 +.alive-project.com
 +.aliveipc.com
 +.aliveitsm.com
@@ -3067,6 +3071,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.biz
 +.binancezh.cc
@@ -3667,7 +3672,6 @@
 +.bridgestonetire.com
 +.bridgestonevan.com
 +.bridgestonewx.com
-+.briefdream.com
 +.brightcove.com
 +.brightcove.net
 +.brightcove.services
@@ -5406,6 +5410,7 @@
 +.delltechnologiesworld.com
 +.deloitte
 +.delta
++.delta-dubbing.online
 +.deluxe.com.hk
 +.delvenetworks.com
 +.demandware.com
@@ -10626,6 +10631,7 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
++.institcgvipss.com
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -11762,6 +11768,7 @@
 +.kzeng.info
 +.l-0005.dc-msedge.net
 +.l-msedge.net
++.l.com
 +.la
 +.la-forum.org
 +.labiennale.org
@@ -16208,7 +16215,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
-+.provideocoalition.com
++.provideocoick.tv
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
@@ -16683,6 +16690,7 @@
 +.redditspace.com
 +.redditstatic.com
 +.redditstatus.com
++.reddituploads.com
 +.redfaptube.com
 +.redgifs.com
 +.redhat.com
@@ -20272,6 +20280,7 @@
 +.veporn.com
 +.vepornhd.club
 +.veporno.net
++.vercel-analytics.com
 +.vercel-dns.com
 +.vercel-insights.com
 +.vercel-status.com
@@ -20279,6 +20288,7 @@
 +.vercel.blog
 +.vercel.com
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.store
